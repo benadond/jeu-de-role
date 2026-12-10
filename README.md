@@ -4,7 +4,7 @@ Application web de gestion de parties de **jeu de rôle sur table**, réalisée 
 
 Elle est pensée pour un club de jeu de rôle : les joueurs créent leurs personnages en respectant les règles du jeu choisi, et les maîtres du jeu (MJ) organisent les séances, les salles et les participants.
 
-Projet de base de données réalisé en décembre 2024, en CPES 2, par David Benadon et Nicolas Lequin. Le rapport complet est dans [`Rapport.pdf`](Rapport.pdf).
+Projet de base de données réalisé en décembre 2024 par David Benadon et Nicolas Lequin, en deuxième année de CPES (classe préparatoire en partenariat avec l'Université Gustave Eiffel, licence mathématiques-informatique). Le rapport complet est dans [`Rapport.pdf`](Rapport.pdf).
 
 ## Sommaire
 
